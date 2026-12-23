@@ -1,0 +1,21 @@
+# The source project also holds private media. Only the release files belong here.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/reuse.md
+!/docs/evaluation.md
+!/skills/
+!/skills/kling-fight-prompts/
+!/skills/kling-fight-prompts/SKILL.md
+!/skills/kling-fight-prompts/references/
+!/skills/kling-fight-prompts/references/camera.md
+!/skills/kling-fight-prompts/references/impact.md
+!/skills/kling-fight-prompts/references/modes.md
+!/skills/kling-fight-prompts/references/preflight.md
+!/skills/kling-fight-prompts/references/production.md
+!/skills/kling-fight-prompts/references/script.md
+!/skills/kling-fight-prompts/references/speed.md
+!/skills/kling-fight-prompts/references/staging.md
+!/skills/kling-fight-prompts/references/story.md
